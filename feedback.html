@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Criminal Minds Fan Site - Feedback</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Criminal Minds Fan Site</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cast.html">Cast</a>
+    <a href="funfacts.html">Fun Facts (Table)</a>
+    <a href="feedback.html">Feedback (Form)</a>
+    <a href="video.html">Video</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Feedback Form</h2>
+
+  <form class="form-box" action="#" method="post">
+    <div class="form-row">
+      <label for="fname">First Name:</label>
+      <input type="text" id="fname" name="fname">
+    </div>
+
+    <div class="form-row">
+      <label for="lname">Last Name:</label>
+      <input type="text" id="lname" name="lname">
+    </div>
+
+    <div class="form-row">
+      <label for="favorite">Favorite Part:</label>
+      <select id="favorite" name="favorite">
+        <option value="cast">Cast</option>
+        <option value="teamwork">Teamwork</option>
+        <option value="mystery">Mystery</option>
+        <option value="investigation">Investigation</option>
+      </select>
+    </div>
+
+    <fieldset style="margin-top: 12px;">
+      <legend>How often do you watch?</legend>
+
+      <input type="radio" id="often" name="watch" value="often">
+      <label for="often" style="width:auto;">Often</label><br>
+
+      <input type="radio" id="sometimes" name="watch" value="sometimes">
+      <label for="sometimes" style="width:auto;">Sometimes</label><br>
+
+      <input type="radio" id="new" name="watch" value="new">
+      <label for="new" style="width:auto;">I’m new to the show</label>
+    </fieldset>
+
+    <div class="form-row" style="margin-top: 12px;">
+      <label for="comments" style="width:auto;">Comments:</label>
+      <textarea id="comments" name="comments"></textarea>
+    </div>
+
+    <div style="margin-top: 12px;">
+      <button type="submit" class="submit-btn">Submit</button>
+      <button type="reset" class="reset-btn">Reset</button>
+    </div>
+  </form>
+</main>
+
+<footer>
+  <p>&copy; 2026 Criminal Minds Fan Site Project</p>
+</footer>
+
+</body>
+</html>
